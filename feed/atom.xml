@@ -1,0 +1,517 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Shlok Khemani - Writing</title>
+  <subtitle>Thoughts on technology, startups, and life by Shlok Khemani</subtitle>
+  <link href="https://shloked.com/feed/atom.xml" rel="self" type="application/atom+xml"/>
+  <link href="https://shloked.com" rel="alternate" type="text/html"/>
+  <id>https://shloked.com</id>
+  <updated>2025-10-16T08:03:37.456Z</updated>
+  <author>
+    <name>Shlok Khemani</name>
+    <uri>https://shloked.com</uri>
+    <email>shlok@example.com</email>
+  </author>
+  <rights>Copyright 2025 Shlok Khemani</rights>
+  <generator>Next.js</generator>
+  
+  <entry>
+    <title>Anthropic's Opinionated Memory Bet</title>
+    <link href="https://shloked.com/writing/claude-memory-tool" rel="alternate" type="text/html"/>
+    <id>https://shloked.com/writing/claude-memory-tool</id>
+    <published>2025-10-14T00:00:00.000Z</published>
+    <updated>2025-10-14T00:00:00.000Z</updated>
+    <author>
+      <name>Shlok Khemani</name>
+      <uri>https://shloked.com</uri>
+    </author>
+    <summary type="text">Anthropic ships native memory as six file operations, betting that models should handle their own retrieval and storage rather than relying on separate systems.</summary>
+    <category term="AI"/>
+    <category term="Claude"/>
+    <category term="Memory"/>
+  </entry>
+  <entry>
+    <title>OpenPoke: Recreating Poke's Architecture</title>
+    <link href="https://shloked.com/writing/openpoke" rel="alternate" type="text/html"/>
+    <id>https://shloked.com/writing/openpoke</id>
+    <published>2025-09-22T00:00:00.000Z</published>
+    <updated>2025-09-22T00:00:00.000Z</updated>
+    <author>
+      <name>Shlok Khemani</name>
+      <uri>https://shloked.com</uri>
+    </author>
+    <summary type="text">Reverse-engineering the Poke assistant and open-sourcing a working prototype of its multi-agent architecture.</summary>
+    <category term="AI"/>
+    <category term="Memory"/>
+  </entry>
+  <entry>
+    <title>Bangalore → Mumbai → Bangalore</title>
+    <link href="https://shloked.com/writing/bangalore-mumbai-bangalore" rel="alternate" type="text/html"/>
+    <id>https://shloked.com/writing/bangalore-mumbai-bangalore</id>
+    <published>2025-09-14T00:00:00.000Z</published>
+    <updated>2025-09-14T00:00:00.000Z</updated>
+    <author>
+      <name>Shlok Khemani</name>
+      <uri>https://shloked.com</uri>
+    </author>
+    <summary type="text">Why I'm moving back to Bangalore after 10 months in Mumbai</summary>
+    <category term="Life"/>
+  </entry>
+  <entry>
+    <title>Claude Memory: A Different Philosophy</title>
+    <link href="https://shloked.com/writing/claude-memory" rel="alternate" type="text/html"/>
+    <id>https://shloked.com/writing/claude-memory</id>
+    <published>2025-09-11T00:00:00.000Z</published>
+    <updated>2025-09-11T00:00:00.000Z</updated>
+    <author>
+      <name>Shlok Khemani</name>
+      <uri>https://shloked.com</uri>
+    </author>
+    <summary type="text">How Claude memory works, how it differs from ChatGPT, and what these approaches reveal.</summary>
+    <category term="AI"/>
+    <category term="Claude"/>
+    <category term="Memory"/>
+  </entry>
+  <entry>
+    <title>ChatGPT Memory and the Bitter Lesson</title>
+    <link href="https://shloked.com/writing/chatgpt-memory-bitter-lesson" rel="alternate" type="text/html"/>
+    <id>https://shloked.com/writing/chatgpt-memory-bitter-lesson</id>
+    <published>2025-09-08T00:00:00.000Z</published>
+    <updated>2025-09-08T00:00:00.000Z</updated>
+    <author>
+      <name>Shlok Khemani</name>
+      <uri>https://shloked.com</uri>
+    </author>
+    <summary type="text">I reverse-engineered ChatGPT's memory system to understand what it stores, how it works (spoiler: not RAG!), and why OpenAI built it this way. Complete with prompts you can try yourself.</summary>
+    <category term="AI"/>
+    <category term="ChatGPT"/>
+    <category term="Memory"/>
+  </entry>
+  <entry>
+    <title>Seven Weeks in San Francisco</title>
+    <link href="https://shloked.com/writing/48-days-in-san-francisco" rel="alternate" type="text/html"/>
+    <id>https://shloked.com/writing/48-days-in-san-francisco</id>
+    <published>2025-08-20T00:00:00.000Z</published>
+    <updated>2025-08-20T00:00:00.000Z</updated>
+    <author>
+      <name>Shlok Khemani</name>
+      <uri>https://shloked.com</uri>
+    </author>
+    <summary type="text">A tech bro's non-tech notes</summary>
+    <category term="Travel"/>
+    <category term="Life"/>
+  </entry>
+  <entry>
+    <title>7 lessons from launching my first AI product</title>
+    <link href="https://shloked.com/writing/7-lessons-from-launching-my-first-ai-product" rel="alternate" type="text/html"/>
+    <id>https://shloked.com/writing/7-lessons-from-launching-my-first-ai-product</id>
+    <published>2025-07-17T00:00:00.000Z</published>
+    <updated>2025-07-17T00:00:00.000Z</updated>
+    <author>
+      <name>Shlok Khemani</name>
+      <uri>https://shloked.com</uri>
+    </author>
+    <summary type="text">In April, I left my job to build software products with AI tools. My first experiment was Dweli, a personal website builder. Two months later, I launched it and... it didn't feel great. Here are the lessons I learned.</summary>
+    <category term="Work"/>
+  </entry>
+  <entry>
+    <title>Notes from watching a master at work</title>
+    <link href="https://shloked.com/writing/notes-from-watching-a-master-at-work" rel="alternate" type="text/html"/>
+    <id>https://shloked.com/writing/notes-from-watching-a-master-at-work</id>
+    <published>2025-05-05T00:00:00.000Z</published>
+    <updated>2025-05-05T00:00:00.000Z</updated>
+    <author>
+      <name>Shlok Khemani</name>
+      <uri>https://shloked.com</uri>
+    </author>
+    <summary type="text">Last night, I watched Academy Award-winning musician AR Rahman perform live in concert. What I didn't expect was for it to become a spiritual experience that I simply have to share with the world.</summary>
+    <category term="Life"/>
+  </entry>
+  <entry>
+    <title>AI is Compressing Crypto Cycles</title>
+    <link href="https://shloked.com/writing/ai-compressing-crypto-cycles" rel="alternate" type="text/html"/>
+    <id>https://shloked.com/writing/ai-compressing-crypto-cycles</id>
+    <published>2025-02-11T00:00:00.000Z</published>
+    <updated>2025-02-11T00:00:00.000Z</updated>
+    <author>
+      <name>Shlok Khemani</name>
+      <uri>https://shloked.com</uri>
+    </author>
+    <summary type="text"></summary>
+    <category term="Crypto"/>
+    <category term="AI"/>
+  </entry>
+  <entry>
+    <title>ChatGPT Deep Research: First Impressions</title>
+    <link href="https://shloked.com/writing/deep-research" rel="alternate" type="text/html"/>
+    <id>https://shloked.com/writing/deep-research</id>
+    <published>2025-02-04T00:00:00.000Z</published>
+    <updated>2025-02-04T00:00:00.000Z</updated>
+    <author>
+      <name>Shlok Khemani</name>
+      <uri>https://shloked.com</uri>
+    </author>
+    <summary type="text"></summary>
+    <category term="AI"/>
+  </entry>
+  <entry>
+    <title>Thinking about aixbt on a Sunday Night</title>
+    <link href="https://shloked.com/writing/aixbt" rel="alternate" type="text/html"/>
+    <id>https://shloked.com/writing/aixbt</id>
+    <published>2025-01-12T00:00:00.000Z</published>
+    <updated>2025-01-12T00:00:00.000Z</updated>
+    <author>
+      <name>Shlok Khemani</name>
+      <uri>https://shloked.com</uri>
+    </author>
+    <summary type="text"></summary>
+    <category term="Crypto"/>
+    <category term="AI"/>
+  </entry>
+  <entry>
+    <title>Decentralized Compute</title>
+    <link href="https://shloked.com/writing/decentralized-compute" rel="alternate" type="text/html"/>
+    <id>https://shloked.com/writing/decentralized-compute</id>
+    <published>2024-11-26T00:00:00.000Z</published>
+    <updated>2024-11-26T00:00:00.000Z</updated>
+    <author>
+      <name>Shlok Khemani</name>
+      <uri>https://shloked.com</uri>
+    </author>
+    <summary type="text">On LLM Training, GPUs, Data Centres, and where Crypto fits in</summary>
+    <category term="Crypto"/>
+    <category term="Work"/>
+    <category term="AI"/>
+  </entry>
+  <entry>
+    <title>Bitcoin Superconductor</title>
+    <link href="https://shloked.com/writing/bitcoin-superconductor" rel="alternate" type="text/html"/>
+    <id>https://shloked.com/writing/bitcoin-superconductor</id>
+    <published>2024-11-13T00:00:00.000Z</published>
+    <updated>2024-11-13T00:00:00.000Z</updated>
+    <author>
+      <name>Shlok Khemani</name>
+      <uri>https://shloked.com</uri>
+    </author>
+    <summary type="text">How Chainflip is bringing BTC liquidity on-chain</summary>
+    <category term="Crypto"/>
+    <category term="Work"/>
+  </entry>
+  <entry>
+    <title>Sentient AI Models</title>
+    <link href="https://shloked.com/writing/sentient-ai-models" rel="alternate" type="text/html"/>
+    <id>https://shloked.com/writing/sentient-ai-models</id>
+    <published>2024-10-29T00:00:00.000Z</published>
+    <updated>2024-10-29T00:00:00.000Z</updated>
+    <author>
+      <name>Shlok Khemani</name>
+      <uri>https://shloked.com</uri>
+    </author>
+    <summary type="text">Monetising Open Source AI</summary>
+    <category term="AI"/>
+    <category term="Crypto"/>
+    <category term="Work"/>
+  </entry>
+  <entry>
+    <title>Does Crypto Matter?</title>
+    <link href="https://shloked.com/writing/does-crypto-matter" rel="alternate" type="text/html"/>
+    <id>https://shloked.com/writing/does-crypto-matter</id>
+    <published>2024-10-15T00:00:00.000Z</published>
+    <updated>2024-10-15T00:00:00.000Z</updated>
+    <author>
+      <name>Shlok Khemani</name>
+      <uri>https://shloked.com</uri>
+    </author>
+    <summary type="text">How crypto will (and will not) change the world</summary>
+    <category term="Crypto"/>
+    <category term="Work"/>
+  </entry>
+  <entry>
+    <title>Actively Validated Services</title>
+    <link href="https://shloked.com/writing/actively-validated-services" rel="alternate" type="text/html"/>
+    <id>https://shloked.com/writing/actively-validated-services</id>
+    <published>2024-09-27T00:00:00.000Z</published>
+    <updated>2024-09-27T00:00:00.000Z</updated>
+    <author>
+      <name>Shlok Khemani</name>
+      <uri>https://shloked.com</uri>
+    </author>
+    <summary type="text">How EigenLayer is unshackling crypto entrepreneurship</summary>
+    <category term="Crypto"/>
+    <category term="Work"/>
+  </entry>
+  <entry>
+    <title>Trusted Enclaves</title>
+    <link href="https://shloked.com/writing/trusted-enclaves" rel="alternate" type="text/html"/>
+    <id>https://shloked.com/writing/trusted-enclaves</id>
+    <published>2024-09-12T00:00:00.000Z</published>
+    <updated>2024-09-12T00:00:00.000Z</updated>
+    <author>
+      <name>Shlok Khemani</name>
+      <uri>https://shloked.com</uri>
+    </author>
+    <summary type="text">On TEEs and why they're important</summary>
+    <category term="Crypto"/>
+    <category term="Work"/>
+  </entry>
+  <entry>
+    <title>Bootstrapping Networks</title>
+    <link href="https://shloked.com/writing/bootstrapping-networks" rel="alternate" type="text/html"/>
+    <id>https://shloked.com/writing/bootstrapping-networks</id>
+    <published>2024-09-05T00:00:00.000Z</published>
+    <updated>2024-09-05T00:00:00.000Z</updated>
+    <author>
+      <name>Shlok Khemani</name>
+      <uri>https://shloked.com</uri>
+    </author>
+    <summary type="text">Solving the cold start problem with zkTLS</summary>
+    <category term="Crypto"/>
+    <category term="Work"/>
+  </entry>
+  <entry>
+    <title>Abstracting Chains</title>
+    <link href="https://shloked.com/writing/abstracting-chains" rel="alternate" type="text/html"/>
+    <id>https://shloked.com/writing/abstracting-chains</id>
+    <published>2024-08-27T00:00:00.000Z</published>
+    <updated>2024-08-27T00:00:00.000Z</updated>
+    <author>
+      <name>Shlok Khemani</name>
+      <uri>https://shloked.com</uri>
+    </author>
+    <summary type="text">Fixing Crypto UX</summary>
+    <category term="Crypto"/>
+    <category term="Work"/>
+  </entry>
+  <entry>
+    <title>The Road to Runes</title>
+    <link href="https://shloked.com/writing/the-road-to-runes" rel="alternate" type="text/html"/>
+    <id>https://shloked.com/writing/the-road-to-runes</id>
+    <published>2024-07-11T00:00:00.000Z</published>
+    <updated>2024-07-11T00:00:00.000Z</updated>
+    <author>
+      <name>Shlok Khemani</name>
+      <uri>https://shloked.com</uri>
+    </author>
+    <summary type="text">Charting the long-winded journey to a fungible token standard on Bitcoin.</summary>
+    <category term="Crypto"/>
+    <category term="Work"/>
+  </entry>
+  <entry>
+    <title>On Token Migrations</title>
+    <link href="https://shloked.com/writing/on-token-migrations" rel="alternate" type="text/html"/>
+    <id>https://shloked.com/writing/on-token-migrations</id>
+    <published>2024-07-01T00:00:00.000Z</published>
+    <updated>2024-07-01T00:00:00.000Z</updated>
+    <author>
+      <name>Shlok Khemani</name>
+      <uri>https://shloked.com</uri>
+    </author>
+    <summary type="text">When Tokens Pivot</summary>
+    <category term="Crypto"/>
+    <category term="Work"/>
+  </entry>
+  <entry>
+    <title>The Data Must Flow</title>
+    <link href="https://shloked.com/writing/the-data-must-flow" rel="alternate" type="text/html"/>
+    <id>https://shloked.com/writing/the-data-must-flow</id>
+    <published>2024-05-30T00:00:00.000Z</published>
+    <updated>2024-05-30T00:00:00.000Z</updated>
+    <author>
+      <name>Shlok Khemani</name>
+      <uri>https://shloked.com</uri>
+    </author>
+    <summary type="text">Easing the struggle for AI data</summary>
+    <category term="Crypto"/>
+    <category term="Work"/>
+    <category term="AI"/>
+  </entry>
+  <entry>
+    <title>Danke, Jürgen</title>
+    <link href="https://shloked.com/writing/danke-jurgen" rel="alternate" type="text/html"/>
+    <id>https://shloked.com/writing/danke-jurgen</id>
+    <published>2024-05-19T00:00:00.000Z</published>
+    <updated>2024-05-19T00:00:00.000Z</updated>
+    <author>
+      <name>Shlok Khemani</name>
+      <uri>https://shloked.com</uri>
+    </author>
+    <summary type="text">To the German who changed my life.</summary>
+    <category term="Life"/>
+  </entry>
+  <entry>
+    <title>Enter The Sanctum</title>
+    <link href="https://shloked.com/writing/enter-the-sanctum" rel="alternate" type="text/html"/>
+    <id>https://shloked.com/writing/enter-the-sanctum</id>
+    <published>2024-05-13T00:00:00.000Z</published>
+    <updated>2024-05-13T00:00:00.000Z</updated>
+    <author>
+      <name>Shlok Khemani</name>
+      <uri>https://shloked.com</uri>
+    </author>
+    <summary type="text">Everybody gets a stake.</summary>
+    <category term="Crypto"/>
+    <category term="Work"/>
+  </entry>
+  <entry>
+    <title>MEV On Solana</title>
+    <link href="https://shloked.com/writing/mev-on-solana" rel="alternate" type="text/html"/>
+    <id>https://shloked.com/writing/mev-on-solana</id>
+    <published>2024-04-17T00:00:00.000Z</published>
+    <updated>2024-04-17T00:00:00.000Z</updated>
+    <author>
+      <name>Shlok Khemani</name>
+      <uri>https://shloked.com</uri>
+    </author>
+    <summary type="text">Breaking down Jito's mempool rollback</summary>
+    <category term="Crypto"/>
+    <category term="Work"/>
+  </entry>
+  <entry>
+    <title>The Heartbeat of a Global State Machine</title>
+    <link href="https://shloked.com/writing/the-heartbeat-of-a-global-state-machine" rel="alternate" type="text/html"/>
+    <id>https://shloked.com/writing/the-heartbeat-of-a-global-state-machine</id>
+    <published>2024-03-03T00:00:00.000Z</published>
+    <updated>2024-03-03T00:00:00.000Z</updated>
+    <author>
+      <name>Shlok Khemani</name>
+      <uri>https://shloked.com</uri>
+    </author>
+    <summary type="text">A deep dive into the importance of and challenges faced by validators on Solana</summary>
+    <category term="Crypto"/>
+  </entry>
+  <entry>
+    <title>2023</title>
+    <link href="https://shloked.com/writing/twenty-twenty-three" rel="alternate" type="text/html"/>
+    <id>https://shloked.com/writing/twenty-twenty-three</id>
+    <published>2024-01-15T00:00:00.000Z</published>
+    <updated>2024-01-15T00:00:00.000Z</updated>
+    <author>
+      <name>Shlok Khemani</name>
+      <uri>https://shloked.com</uri>
+    </author>
+    <summary type="text">Reflections, learnings, and setting the stage for the new year.</summary>
+    <category term="Travel"/>
+    <category term="Life"/>
+  </entry>
+  <entry>
+    <title>Multi-Model Apps and OpenRouter</title>
+    <link href="https://shloked.com/writing/multi-model-open-router" rel="alternate" type="text/html"/>
+    <id>https://shloked.com/writing/multi-model-open-router</id>
+    <published>2023-12-19T00:00:00.000Z</published>
+    <updated>2023-12-19T00:00:00.000Z</updated>
+    <author>
+      <name>Shlok Khemani</name>
+      <uri>https://shloked.com</uri>
+    </author>
+    <summary type="text">On the need for developers to adopt a multi-model LLM approach and OpenRouter, a service facilitating it</summary>
+    <category term="AI"/>
+  </entry>
+  <entry>
+    <title>Pricing Models for LLM Apps</title>
+    <link href="https://shloked.com/writing/ai-pricing-models" rel="alternate" type="text/html"/>
+    <id>https://shloked.com/writing/ai-pricing-models</id>
+    <published>2023-12-09T00:00:00.000Z</published>
+    <updated>2023-12-09T00:00:00.000Z</updated>
+    <author>
+      <name>Shlok Khemani</name>
+      <uri>https://shloked.com</uri>
+    </author>
+    <summary type="text">A new paradigm in tech requires rethinking how companies price software</summary>
+    <category term="AI"/>
+  </entry>
+  <entry>
+    <title>A Guide to LLM Capabilities</title>
+    <link href="https://shloked.com/writing/llm-emerging-capabilities" rel="alternate" type="text/html"/>
+    <id>https://shloked.com/writing/llm-emerging-capabilities</id>
+    <published>2023-11-30T00:00:00.000Z</published>
+    <updated>2023-11-30T00:00:00.000Z</updated>
+    <author>
+      <name>Shlok Khemani</name>
+      <uri>https://shloked.com</uri>
+    </author>
+    <summary type="text">A practical breakdown of how LLMs work and the new capabilities they unlock</summary>
+    <category term="AI"/>
+  </entry>
+  <entry>
+    <title>Mardi Himal</title>
+    <link href="https://shloked.com/writing/mardi-himal" rel="alternate" type="text/html"/>
+    <id>https://shloked.com/writing/mardi-himal</id>
+    <published>2023-11-08T00:00:00.000Z</published>
+    <updated>2023-11-08T00:00:00.000Z</updated>
+    <author>
+      <name>Shlok Khemani</name>
+      <uri>https://shloked.com</uri>
+    </author>
+    <summary type="text">Why this Himalayan trek in Nepal has to be your next vacation</summary>
+    <category term="Travel"/>
+  </entry>
+  <entry>
+    <title>Now is the Time to Code</title>
+    <link href="https://shloked.com/writing/time-to-code" rel="alternate" type="text/html"/>
+    <id>https://shloked.com/writing/time-to-code</id>
+    <published>2023-09-07T00:00:00.000Z</published>
+    <updated>2023-09-07T00:00:00.000Z</updated>
+    <author>
+      <name>Shlok Khemani</name>
+      <uri>https://shloked.com</uri>
+    </author>
+    <summary type="text">Making a case for why you should learn to code over the next year</summary>
+    <category term="AI"/>
+  </entry>
+  <entry>
+    <title>On Leaving Web3 Gaming</title>
+    <link href="https://shloked.com/writing/on-leaving-web3-gaming" rel="alternate" type="text/html"/>
+    <id>https://shloked.com/writing/on-leaving-web3-gaming</id>
+    <published>2023-09-04T00:00:00.000Z</published>
+    <updated>2023-09-04T00:00:00.000Z</updated>
+    <author>
+      <name>Shlok Khemani</name>
+      <uri>https://shloked.com</uri>
+    </author>
+    <summary type="text">Some reflections on the space, where I see it going, why I am leaving, and what next</summary>
+    <category term="Crypto"/>
+    <category term="Career"/>
+    <category term="Gaming"/>
+  </entry>
+  <entry>
+    <title>The Zynga Mafia in Web3 Gaming</title>
+    <link href="https://shloked.com/writing/zynga-mafia" rel="alternate" type="text/html"/>
+    <id>https://shloked.com/writing/zynga-mafia</id>
+    <published>2023-04-16T00:00:00.000Z</published>
+    <updated>2023-04-16T00:00:00.000Z</updated>
+    <author>
+      <name>Shlok Khemani</name>
+      <uri>https://shloked.com</uri>
+    </author>
+    <summary type="text">Zynga is one of the most important companies in the history of gaming. Now, the folks that made it big, are trying to replicate their success on the blockchain.</summary>
+    <category term="Crypto"/>
+    <category term="Gaming"/>
+  </entry>
+  <entry>
+    <title>South Korea: Underrated Leaders in Web3 Gaming</title>
+    <link href="https://shloked.com/writing/south-korea-web3-gaming" rel="alternate" type="text/html"/>
+    <id>https://shloked.com/writing/south-korea-web3-gaming</id>
+    <published>2023-03-07T00:00:00.000Z</published>
+    <updated>2023-03-07T00:00:00.000Z</updated>
+    <author>
+      <name>Shlok Khemani</name>
+      <uri>https://shloked.com</uri>
+    </author>
+    <summary type="text">The country has pioneered some of the biggest movements in gaming history. Now, it is right at the forefront of another one</summary>
+    <category term="Crypto"/>
+    <category term="Gaming"/>
+  </entry>
+  <entry>
+    <title>Skyweaver: Fulfilling the Promise of a Crypto Game</title>
+    <link href="https://shloked.com/writing/skyweaver" rel="alternate" type="text/html"/>
+    <id>https://shloked.com/writing/skyweaver</id>
+    <published>2022-06-15T00:00:00.000Z</published>
+    <updated>2023-06-15T00:00:00.000Z</updated>
+    <author>
+      <name>Shlok Khemani</name>
+      <uri>https://shloked.com</uri>
+    </author>
+    <summary type="text">Lessons to learn from the dark horse of crypto gaming</summary>
+    <category term="Crypto"/>
+    <category term="Gaming"/>
+  </entry>
+</feed>

@@ -1,0 +1,408 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Shlok Khemani - Writing</title>
+    <description>Thoughts on technology, startups, and life by Shlok Khemani</description>
+    <link>https://shloked.com</link>
+    <language>en-US</language>
+    <lastBuildDate>Thu, 16 Oct 2025 08:03:37 GMT</lastBuildDate>
+    <atom:link href="https://shloked.com/feed/rss.xml" rel="self" type="application/rss+xml"/>
+    <copyright>Copyright 2025 Shlok Khemani</copyright>
+    <managingEditor>shlok@example.com (Shlok Khemani)</managingEditor>
+    <webMaster>shlok@example.com (Shlok Khemani)</webMaster>
+    <generator>Next.js</generator>
+    
+    <item>
+      <title><![CDATA[Anthropic's Opinionated Memory Bet]]></title>
+      <description><![CDATA[Anthropic ships native memory as six file operations, betting that models should handle their own retrieval and storage rather than relying on separate systems.]]></description>
+      <link>https://shloked.com/writing/claude-memory-tool</link>
+      <guid isPermaLink="true">https://shloked.com/writing/claude-memory-tool</guid>
+      <pubDate>Tue, 14 Oct 2025 00:00:00 GMT</pubDate>
+      <author>shlok@example.com (Shlok Khemani)</author>
+      <category>AI</category>
+      <category>Claude</category>
+      <category>Memory</category>
+      <enclosure url="/images/blog/anthropic-memory/cover.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title><![CDATA[OpenPoke: Recreating Poke's Architecture]]></title>
+      <description><![CDATA[Reverse-engineering the Poke assistant and open-sourcing a working prototype of its multi-agent architecture.]]></description>
+      <link>https://shloked.com/writing/openpoke</link>
+      <guid isPermaLink="true">https://shloked.com/writing/openpoke</guid>
+      <pubDate>Mon, 22 Sep 2025 00:00:00 GMT</pubDate>
+      <author>shlok@example.com (Shlok Khemani)</author>
+      <category>AI</category>
+      <category>Memory</category>
+      <enclosure url="https://shloked.com/images/blog/poke/what-is-open.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title><![CDATA[Bangalore → Mumbai → Bangalore]]></title>
+      <description><![CDATA[Why I'm moving back to Bangalore after 10 months in Mumbai]]></description>
+      <link>https://shloked.com/writing/bangalore-mumbai-bangalore</link>
+      <guid isPermaLink="true">https://shloked.com/writing/bangalore-mumbai-bangalore</guid>
+      <pubDate>Sun, 14 Sep 2025 00:00:00 GMT</pubDate>
+      <author>shlok@example.com (Shlok Khemani)</author>
+      <category>Life</category>
+      
+    </item>
+    <item>
+      <title><![CDATA[Claude Memory: A Different Philosophy]]></title>
+      <description><![CDATA[How Claude memory works, how it differs from ChatGPT, and what these approaches reveal.]]></description>
+      <link>https://shloked.com/writing/claude-memory</link>
+      <guid isPermaLink="true">https://shloked.com/writing/claude-memory</guid>
+      <pubDate>Thu, 11 Sep 2025 00:00:00 GMT</pubDate>
+      <author>shlok@example.com (Shlok Khemani)</author>
+      <category>AI</category>
+      <category>Claude</category>
+      <category>Memory</category>
+      <enclosure url="https://shloked.com/images/blog/claude-memory/multiple-searches.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title><![CDATA[ChatGPT Memory and the Bitter Lesson]]></title>
+      <description><![CDATA[I reverse-engineered ChatGPT's memory system to understand what it stores, how it works (spoiler: not RAG!), and why OpenAI built it this way. Complete with prompts you can try yourself.]]></description>
+      <link>https://shloked.com/writing/chatgpt-memory-bitter-lesson</link>
+      <guid isPermaLink="true">https://shloked.com/writing/chatgpt-memory-bitter-lesson</guid>
+      <pubDate>Mon, 08 Sep 2025 00:00:00 GMT</pubDate>
+      <author>shlok@example.com (Shlok Khemani)</author>
+      <category>AI</category>
+      <category>ChatGPT</category>
+      <category>Memory</category>
+      
+    </item>
+    <item>
+      <title><![CDATA[Seven Weeks in San Francisco]]></title>
+      <description><![CDATA[A tech bro's non-tech notes]]></description>
+      <link>https://shloked.com/writing/48-days-in-san-francisco</link>
+      <guid isPermaLink="true">https://shloked.com/writing/48-days-in-san-francisco</guid>
+      <pubDate>Wed, 20 Aug 2025 00:00:00 GMT</pubDate>
+      <author>shlok@example.com (Shlok Khemani)</author>
+      <category>Travel</category>
+      <category>Life</category>
+      <enclosure url="https://substackcdn.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9308c6de-f30a-45f5-a44a-d5d0e04ebab2_3699x2774.jpeg" type="image/jpeg" />
+    </item>
+    <item>
+      <title><![CDATA[7 lessons from launching my first AI product]]></title>
+      <description><![CDATA[In April, I left my job to build software products with AI tools. My first experiment was Dweli, a personal website builder. Two months later, I launched it and... it didn't feel great. Here are the lessons I learned.]]></description>
+      <link>https://shloked.com/writing/7-lessons-from-launching-my-first-ai-product</link>
+      <guid isPermaLink="true">https://shloked.com/writing/7-lessons-from-launching-my-first-ai-product</guid>
+      <pubDate>Thu, 17 Jul 2025 00:00:00 GMT</pubDate>
+      <author>shlok@example.com (Shlok Khemani)</author>
+      <category>Work</category>
+      
+    </item>
+    <item>
+      <title><![CDATA[Notes from watching a master at work]]></title>
+      <description><![CDATA[Last night, I watched Academy Award-winning musician AR Rahman perform live in concert. What I didn't expect was for it to become a spiritual experience that I simply have to share with the world.]]></description>
+      <link>https://shloked.com/writing/notes-from-watching-a-master-at-work</link>
+      <guid isPermaLink="true">https://shloked.com/writing/notes-from-watching-a-master-at-work</guid>
+      <pubDate>Mon, 05 May 2025 00:00:00 GMT</pubDate>
+      <author>shlok@example.com (Shlok Khemani)</author>
+      <category>Life</category>
+      
+    </item>
+    <item>
+      <title><![CDATA[AI is Compressing Crypto Cycles]]></title>
+      <description><![CDATA[]]></description>
+      <link>https://shloked.com/writing/ai-compressing-crypto-cycles</link>
+      <guid isPermaLink="true">https://shloked.com/writing/ai-compressing-crypto-cycles</guid>
+      <pubDate>Tue, 11 Feb 2025 00:00:00 GMT</pubDate>
+      <author>shlok@example.com (Shlok Khemani)</author>
+      <category>Crypto</category>
+      <category>AI</category>
+      
+    </item>
+    <item>
+      <title><![CDATA[ChatGPT Deep Research: First Impressions]]></title>
+      <description><![CDATA[]]></description>
+      <link>https://shloked.com/writing/deep-research</link>
+      <guid isPermaLink="true">https://shloked.com/writing/deep-research</guid>
+      <pubDate>Tue, 04 Feb 2025 00:00:00 GMT</pubDate>
+      <author>shlok@example.com (Shlok Khemani)</author>
+      <category>AI</category>
+      
+    </item>
+    <item>
+      <title><![CDATA[Thinking about aixbt on a Sunday Night]]></title>
+      <description><![CDATA[]]></description>
+      <link>https://shloked.com/writing/aixbt</link>
+      <guid isPermaLink="true">https://shloked.com/writing/aixbt</guid>
+      <pubDate>Sun, 12 Jan 2025 00:00:00 GMT</pubDate>
+      <author>shlok@example.com (Shlok Khemani)</author>
+      <category>Crypto</category>
+      <category>AI</category>
+      
+    </item>
+    <item>
+      <title><![CDATA[Decentralized Compute]]></title>
+      <description><![CDATA[On LLM Training, GPUs, Data Centres, and where Crypto fits in]]></description>
+      <link>https://shloked.com/writing/decentralized-compute</link>
+      <guid isPermaLink="true">https://shloked.com/writing/decentralized-compute</guid>
+      <pubDate>Tue, 26 Nov 2024 00:00:00 GMT</pubDate>
+      <author>shlok@example.com (Shlok Khemani)</author>
+      <category>Crypto</category>
+      <category>Work</category>
+      <category>AI</category>
+      
+    </item>
+    <item>
+      <title><![CDATA[Bitcoin Superconductor]]></title>
+      <description><![CDATA[How Chainflip is bringing BTC liquidity on-chain]]></description>
+      <link>https://shloked.com/writing/bitcoin-superconductor</link>
+      <guid isPermaLink="true">https://shloked.com/writing/bitcoin-superconductor</guid>
+      <pubDate>Wed, 13 Nov 2024 00:00:00 GMT</pubDate>
+      <author>shlok@example.com (Shlok Khemani)</author>
+      <category>Crypto</category>
+      <category>Work</category>
+      
+    </item>
+    <item>
+      <title><![CDATA[Sentient AI Models]]></title>
+      <description><![CDATA[Monetising Open Source AI]]></description>
+      <link>https://shloked.com/writing/sentient-ai-models</link>
+      <guid isPermaLink="true">https://shloked.com/writing/sentient-ai-models</guid>
+      <pubDate>Tue, 29 Oct 2024 00:00:00 GMT</pubDate>
+      <author>shlok@example.com (Shlok Khemani)</author>
+      <category>AI</category>
+      <category>Crypto</category>
+      <category>Work</category>
+      
+    </item>
+    <item>
+      <title><![CDATA[Does Crypto Matter?]]></title>
+      <description><![CDATA[How crypto will (and will not) change the world]]></description>
+      <link>https://shloked.com/writing/does-crypto-matter</link>
+      <guid isPermaLink="true">https://shloked.com/writing/does-crypto-matter</guid>
+      <pubDate>Tue, 15 Oct 2024 00:00:00 GMT</pubDate>
+      <author>shlok@example.com (Shlok Khemani)</author>
+      <category>Crypto</category>
+      <category>Work</category>
+      
+    </item>
+    <item>
+      <title><![CDATA[Actively Validated Services]]></title>
+      <description><![CDATA[How EigenLayer is unshackling crypto entrepreneurship]]></description>
+      <link>https://shloked.com/writing/actively-validated-services</link>
+      <guid isPermaLink="true">https://shloked.com/writing/actively-validated-services</guid>
+      <pubDate>Fri, 27 Sep 2024 00:00:00 GMT</pubDate>
+      <author>shlok@example.com (Shlok Khemani)</author>
+      <category>Crypto</category>
+      <category>Work</category>
+      
+    </item>
+    <item>
+      <title><![CDATA[Trusted Enclaves]]></title>
+      <description><![CDATA[On TEEs and why they're important]]></description>
+      <link>https://shloked.com/writing/trusted-enclaves</link>
+      <guid isPermaLink="true">https://shloked.com/writing/trusted-enclaves</guid>
+      <pubDate>Thu, 12 Sep 2024 00:00:00 GMT</pubDate>
+      <author>shlok@example.com (Shlok Khemani)</author>
+      <category>Crypto</category>
+      <category>Work</category>
+      
+    </item>
+    <item>
+      <title><![CDATA[Bootstrapping Networks]]></title>
+      <description><![CDATA[Solving the cold start problem with zkTLS]]></description>
+      <link>https://shloked.com/writing/bootstrapping-networks</link>
+      <guid isPermaLink="true">https://shloked.com/writing/bootstrapping-networks</guid>
+      <pubDate>Thu, 05 Sep 2024 00:00:00 GMT</pubDate>
+      <author>shlok@example.com (Shlok Khemani)</author>
+      <category>Crypto</category>
+      <category>Work</category>
+      
+    </item>
+    <item>
+      <title><![CDATA[Abstracting Chains]]></title>
+      <description><![CDATA[Fixing Crypto UX]]></description>
+      <link>https://shloked.com/writing/abstracting-chains</link>
+      <guid isPermaLink="true">https://shloked.com/writing/abstracting-chains</guid>
+      <pubDate>Tue, 27 Aug 2024 00:00:00 GMT</pubDate>
+      <author>shlok@example.com (Shlok Khemani)</author>
+      <category>Crypto</category>
+      <category>Work</category>
+      
+    </item>
+    <item>
+      <title><![CDATA[The Road to Runes]]></title>
+      <description><![CDATA[Charting the long-winded journey to a fungible token standard on Bitcoin.]]></description>
+      <link>https://shloked.com/writing/the-road-to-runes</link>
+      <guid isPermaLink="true">https://shloked.com/writing/the-road-to-runes</guid>
+      <pubDate>Thu, 11 Jul 2024 00:00:00 GMT</pubDate>
+      <author>shlok@example.com (Shlok Khemani)</author>
+      <category>Crypto</category>
+      <category>Work</category>
+      
+    </item>
+    <item>
+      <title><![CDATA[On Token Migrations]]></title>
+      <description><![CDATA[When Tokens Pivot]]></description>
+      <link>https://shloked.com/writing/on-token-migrations</link>
+      <guid isPermaLink="true">https://shloked.com/writing/on-token-migrations</guid>
+      <pubDate>Mon, 01 Jul 2024 00:00:00 GMT</pubDate>
+      <author>shlok@example.com (Shlok Khemani)</author>
+      <category>Crypto</category>
+      <category>Work</category>
+      
+    </item>
+    <item>
+      <title><![CDATA[The Data Must Flow]]></title>
+      <description><![CDATA[Easing the struggle for AI data]]></description>
+      <link>https://shloked.com/writing/the-data-must-flow</link>
+      <guid isPermaLink="true">https://shloked.com/writing/the-data-must-flow</guid>
+      <pubDate>Thu, 30 May 2024 00:00:00 GMT</pubDate>
+      <author>shlok@example.com (Shlok Khemani)</author>
+      <category>Crypto</category>
+      <category>Work</category>
+      <category>AI</category>
+      
+    </item>
+    <item>
+      <title><![CDATA[Danke, Jürgen]]></title>
+      <description><![CDATA[To the German who changed my life.]]></description>
+      <link>https://shloked.com/writing/danke-jurgen</link>
+      <guid isPermaLink="true">https://shloked.com/writing/danke-jurgen</guid>
+      <pubDate>Sun, 19 May 2024 00:00:00 GMT</pubDate>
+      <author>shlok@example.com (Shlok Khemani)</author>
+      <category>Life</category>
+      
+    </item>
+    <item>
+      <title><![CDATA[Enter The Sanctum]]></title>
+      <description><![CDATA[Everybody gets a stake.]]></description>
+      <link>https://shloked.com/writing/enter-the-sanctum</link>
+      <guid isPermaLink="true">https://shloked.com/writing/enter-the-sanctum</guid>
+      <pubDate>Mon, 13 May 2024 00:00:00 GMT</pubDate>
+      <author>shlok@example.com (Shlok Khemani)</author>
+      <category>Crypto</category>
+      <category>Work</category>
+      
+    </item>
+    <item>
+      <title><![CDATA[MEV On Solana]]></title>
+      <description><![CDATA[Breaking down Jito's mempool rollback]]></description>
+      <link>https://shloked.com/writing/mev-on-solana</link>
+      <guid isPermaLink="true">https://shloked.com/writing/mev-on-solana</guid>
+      <pubDate>Wed, 17 Apr 2024 00:00:00 GMT</pubDate>
+      <author>shlok@example.com (Shlok Khemani)</author>
+      <category>Crypto</category>
+      <category>Work</category>
+      
+    </item>
+    <item>
+      <title><![CDATA[The Heartbeat of a Global State Machine]]></title>
+      <description><![CDATA[A deep dive into the importance of and challenges faced by validators on Solana]]></description>
+      <link>https://shloked.com/writing/the-heartbeat-of-a-global-state-machine</link>
+      <guid isPermaLink="true">https://shloked.com/writing/the-heartbeat-of-a-global-state-machine</guid>
+      <pubDate>Sun, 03 Mar 2024 00:00:00 GMT</pubDate>
+      <author>shlok@example.com (Shlok Khemani)</author>
+      <category>Crypto</category>
+      
+    </item>
+    <item>
+      <title><![CDATA[2023]]></title>
+      <description><![CDATA[Reflections, learnings, and setting the stage for the new year.]]></description>
+      <link>https://shloked.com/writing/twenty-twenty-three</link>
+      <guid isPermaLink="true">https://shloked.com/writing/twenty-twenty-three</guid>
+      <pubDate>Mon, 15 Jan 2024 00:00:00 GMT</pubDate>
+      <author>shlok@example.com (Shlok Khemani)</author>
+      <category>Travel</category>
+      <category>Life</category>
+      
+    </item>
+    <item>
+      <title><![CDATA[Multi-Model Apps and OpenRouter]]></title>
+      <description><![CDATA[On the need for developers to adopt a multi-model LLM approach and OpenRouter, a service facilitating it]]></description>
+      <link>https://shloked.com/writing/multi-model-open-router</link>
+      <guid isPermaLink="true">https://shloked.com/writing/multi-model-open-router</guid>
+      <pubDate>Tue, 19 Dec 2023 00:00:00 GMT</pubDate>
+      <author>shlok@example.com (Shlok Khemani)</author>
+      <category>AI</category>
+      
+    </item>
+    <item>
+      <title><![CDATA[Pricing Models for LLM Apps]]></title>
+      <description><![CDATA[A new paradigm in tech requires rethinking how companies price software]]></description>
+      <link>https://shloked.com/writing/ai-pricing-models</link>
+      <guid isPermaLink="true">https://shloked.com/writing/ai-pricing-models</guid>
+      <pubDate>Sat, 09 Dec 2023 00:00:00 GMT</pubDate>
+      <author>shlok@example.com (Shlok Khemani)</author>
+      <category>AI</category>
+      
+    </item>
+    <item>
+      <title><![CDATA[A Guide to LLM Capabilities]]></title>
+      <description><![CDATA[A practical breakdown of how LLMs work and the new capabilities they unlock]]></description>
+      <link>https://shloked.com/writing/llm-emerging-capabilities</link>
+      <guid isPermaLink="true">https://shloked.com/writing/llm-emerging-capabilities</guid>
+      <pubDate>Thu, 30 Nov 2023 00:00:00 GMT</pubDate>
+      <author>shlok@example.com (Shlok Khemani)</author>
+      <category>AI</category>
+      
+    </item>
+    <item>
+      <title><![CDATA[Mardi Himal]]></title>
+      <description><![CDATA[Why this Himalayan trek in Nepal has to be your next vacation]]></description>
+      <link>https://shloked.com/writing/mardi-himal</link>
+      <guid isPermaLink="true">https://shloked.com/writing/mardi-himal</guid>
+      <pubDate>Wed, 08 Nov 2023 00:00:00 GMT</pubDate>
+      <author>shlok@example.com (Shlok Khemani)</author>
+      <category>Travel</category>
+      
+    </item>
+    <item>
+      <title><![CDATA[Now is the Time to Code]]></title>
+      <description><![CDATA[Making a case for why you should learn to code over the next year]]></description>
+      <link>https://shloked.com/writing/time-to-code</link>
+      <guid isPermaLink="true">https://shloked.com/writing/time-to-code</guid>
+      <pubDate>Thu, 07 Sep 2023 00:00:00 GMT</pubDate>
+      <author>shlok@example.com (Shlok Khemani)</author>
+      <category>AI</category>
+      
+    </item>
+    <item>
+      <title><![CDATA[On Leaving Web3 Gaming]]></title>
+      <description><![CDATA[Some reflections on the space, where I see it going, why I am leaving, and what next]]></description>
+      <link>https://shloked.com/writing/on-leaving-web3-gaming</link>
+      <guid isPermaLink="true">https://shloked.com/writing/on-leaving-web3-gaming</guid>
+      <pubDate>Mon, 04 Sep 2023 00:00:00 GMT</pubDate>
+      <author>shlok@example.com (Shlok Khemani)</author>
+      <category>Crypto</category>
+      <category>Career</category>
+      <category>Gaming</category>
+      
+    </item>
+    <item>
+      <title><![CDATA[The Zynga Mafia in Web3 Gaming]]></title>
+      <description><![CDATA[Zynga is one of the most important companies in the history of gaming. Now, the folks that made it big, are trying to replicate their success on the blockchain.]]></description>
+      <link>https://shloked.com/writing/zynga-mafia</link>
+      <guid isPermaLink="true">https://shloked.com/writing/zynga-mafia</guid>
+      <pubDate>Sun, 16 Apr 2023 00:00:00 GMT</pubDate>
+      <author>shlok@example.com (Shlok Khemani)</author>
+      <category>Crypto</category>
+      <category>Gaming</category>
+      
+    </item>
+    <item>
+      <title><![CDATA[South Korea: Underrated Leaders in Web3 Gaming]]></title>
+      <description><![CDATA[The country has pioneered some of the biggest movements in gaming history. Now, it is right at the forefront of another one]]></description>
+      <link>https://shloked.com/writing/south-korea-web3-gaming</link>
+      <guid isPermaLink="true">https://shloked.com/writing/south-korea-web3-gaming</guid>
+      <pubDate>Tue, 07 Mar 2023 00:00:00 GMT</pubDate>
+      <author>shlok@example.com (Shlok Khemani)</author>
+      <category>Crypto</category>
+      <category>Gaming</category>
+      
+    </item>
+    <item>
+      <title><![CDATA[Skyweaver: Fulfilling the Promise of a Crypto Game]]></title>
+      <description><![CDATA[Lessons to learn from the dark horse of crypto gaming]]></description>
+      <link>https://shloked.com/writing/skyweaver</link>
+      <guid isPermaLink="true">https://shloked.com/writing/skyweaver</guid>
+      <pubDate>Wed, 15 Jun 2022 00:00:00 GMT</pubDate>
+      <author>shlok@example.com (Shlok Khemani)</author>
+      <category>Crypto</category>
+      <category>Gaming</category>
+      
+    </item>
+  </channel>
+</rss>
