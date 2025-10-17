@@ -58,7 +58,7 @@ This is a static site that can be deployed to:
 
 ## Original Design
 
-This site is based on the excellent design by Shlok Khemani (https://www.shloked.com/).
+This site is based on the excellent design by Jason Sher (https://www.shloked.com/).
 
 ## License
 

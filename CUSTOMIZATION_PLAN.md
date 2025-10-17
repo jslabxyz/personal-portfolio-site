@@ -11,7 +11,7 @@ Based on analysis of the downloaded shloked.com website, this is a Next.js-based
 ## Key Areas for Customization
 
 ### 1. Personal Information & Branding
-- **Name & Bio**: Replace "Shlok Khemani" with your name and bio
+- **Name & Bio**: Replace "Jason Sher" with your name and bio
 - **Location**: Update from "Bengaluru, India" to your location
 - **Professional Description**: Change writer/programmer description to match your role
 - **Profile Image**: Replace profile.jpg in `_next/` folder
